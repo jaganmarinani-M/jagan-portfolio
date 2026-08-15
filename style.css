@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#fff;color:#111;transition:.3s}
+nav{background:#111;color:#fff;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px;position:sticky;top:0;z-index:10;flex-wrap:wrap}
+nav h2{margin:0}
+nav a{color:#fff;text-decoration:none;margin:6px}
+nav a:hover{text-decoration:underline}
+button{padding:10px 18px;border:0;border-radius:6px;cursor:pointer}
+nav button{margin-left:8px}
+.container{padding:70px 20px;min-height:300px;text-align:center}
+.hero{min-height:70vh;display:flex;flex-direction:column;justify-content:center}
+.skills{display:flex;justify-content:center;gap:15px;flex-wrap:wrap}
+.skills div{background:#111;color:#fff;padding:15px 25px;border-radius:8px}
+.project,.response{border:1px solid #999;padding:20px;margin:15px auto;max-width:550px;border-radius:10px}
+input,textarea{display:block;width:min(90%,400px);padding:12px;margin:10px auto;border:1px solid #aaa;border-radius:6px}
+textarea{height:120px}
+#successMessage{color:green}
+#loginMessage{color:red}
+#responseBox{display:none}
+footer{background:#111;color:#fff;text-align:center;padding:20px}
+.dark{background:#181818;color:#fff}
+.dark .project,.dark .response{border-color:#ddd}
+.dark input,.dark textarea{background:#292929;color:#fff}
+.dark .skills div{background:#fff;color:#111}
